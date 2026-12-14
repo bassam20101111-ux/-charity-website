@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منصة عطاء | الجمعيات الخيرية في السعودية</title>
+<style>
+:root{--black:#05070d;--dark:#0b1220;--panel:#101a2e;--blue:#2f7bff;--blue2:#60a5fa;--text:#e6edf8;--muted:#9fb0cc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Tahoma,"Segoe UI",Arial,sans-serif;background:var(--black);color:var(--text);line-height:1.9}
+nav{position:sticky;top:0;z-index:10;background:rgba(5,7,13,.92);border-bottom:1px solid var(--blue);display:flex;justify-content:space-between;align-items:center;padding:10px 5%;flex-wrap:wrap;gap:8px}
+nav .brand{color:var(--blue2);font-weight:bold;font-size:1.2rem}
+nav ul{list-style:none;display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:var(--text);text-decoration:none;padding:6px 14px;border-radius:20px;transition:.2s}
+nav a:hover{background:var(--blue);color:#fff}
+header{text-align:center;padding:90px 20px;background:radial-gradient(circle at top,#12307a,var(--black) 70%)}
+header h1{font-size:2.6rem;color:#fff}
+header p{color:var(--muted);margin:12px 0 24px}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:12px 28px;border-radius:30px;text-decoration:none;font-weight:bold;border:0;cursor:pointer;font:inherit}
+.btn:hover{background:#1d5fd6}
+section{max-width:1000px;margin:auto;padding:50px 20px}
+h2{color:var(--blue2);margin-bottom:20px;border-right:5px solid var(--blue);padding-right:12px}
+.notice{background:var(--panel);border:1px dashed var(--blue);border-radius:10px;padding:14px;color:var(--muted);margin-bottom:20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.f{background:var(--panel);color:var(--text);border:1px solid var(--blue);padding:6px 18px;border-radius:20px;font:inherit;cursor:pointer}
+.f.on,.f:hover{background:var(--blue);color:#fff}
+.charity{display:flex;background:var(--panel);border-radius:14px;overflow:hidden;margin:16px 0;border:1px solid #1b2a4a;transition:.2s}
+.charity:hover{transform:translateY(-3px);border-color:var(--blue)}
+.thumb{width:180px;flex-shrink:0;background:linear-gradient(135deg,#0b2a6b,var(--blue));display:flex;align-items:center;justify-content:center;font-size:4rem}
+.info{padding:16px 20px;flex:1}
+.info h3{display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:1.05rem}
+.logo{width:40px;height:40px;flex-shrink:0;border-radius:50%;background:#0b2a6b;border:2px solid var(--blue2);display:inline-flex;align-items:center;justify-content:center;font-size:1.3rem}
+.tag{display:inline-block;background:var(--blue);color:#fff;border-radius:12px;padding:0 12px;font-size:.85rem}
+.info p{color:var(--muted);margin:8px 0}
+.info a{color:var(--blue2)}
+.info a.site{display:inline-block;background:var(--blue);color:#fff;padding:2px 14px;border-radius:14px;text-decoration:none;margin-right:10px;font-size:.9rem}
+form{display:grid;gap:12px;background:var(--panel);padding:24px;border-radius:14px;border:1px solid #1b2a4a}
+input,textarea{padding:12px;border-radius:8px;border:1px solid #2a3d66;background:var(--dark);color:var(--text);font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--blue)}
+footer{background:var(--dark);border-top:1px solid var(--blue);text-align:center;padding:30px 20px;color:var(--muted)}
+footer h3{color:var(--blue2)}
+footer a{color:var(--blue2)}
+@media(max-width:640px){.charity{flex-direction:column}.thumb{width:100%;height:100px}header h1{font-size:1.8rem}}
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="brand">💙 منصة عطاء</span>
+  <ul>
+    <li><a href="#home">الرئيسية</a></li>
+    <li><a href="#about">عن الموقع</a></li>
+    <li><a href="#charities">الجمعيات</a></li>
+    <li><a href="#contact">اتصل بنا</a></li>
+  </ul>
+</nav>
+
+<header id="home">
+  <h1>الجمعيات الخيرية في السعودية</h1>
+  <p>تعرّف على جمعيات حقيقية حسب تخصصها قبل أن تتبرع</p>
+  <a class="btn" href="#charities">تصفح الجمعيات</a>
+</header>
+
+<section id="about">
+  <h2>عن الموقع</h2>
+  <p class="notice">يعرض الموقع 10 جمعيات خيرية سعودية حقيقية مصنفة حسب التخصص (أيتام، غذاء، صحة، أسر، إعاقة). المعلومات مأخوذة من أخبار وتقارير منشورة، ويوجد رابط المصدر تحت كل جمعية. الأرقام قد تتغير، فتأكد من الموقع الرسمي للجمعية قبل الاعتماد عليها. الموقع لا يقارن بين الجمعيات ولا يرتبها من الأفضل للأسوأ.</p>
+</section>
+
+<section id="charities">
+  <h2>الجمعيات حسب التخصص</h2>
+  <div class="filters"><button class="f on" data-c="الكل">الكل</button><button class="f" data-c="أيتام">أيتام</button><button class="f" data-c="غذاء">غذاء</button><button class="f" data-c="صحة">صحة</button><button class="f" data-c="أسر">أسر</button><button class="f" data-c="إعاقة">إعاقة</button></div>
+  
+    <article class="charity" data-c="أيتام">
+      <div class="thumb">🧒</div>
+      <div class="info">
+        <h3><span class="logo">🧒</span>الجمعية الخيرية لرعاية الأيتام بمنطقة الرياض «إنسان»</h3>
+        <span class="tag">أيتام</span>
+        <p>تهتم برعاية الأيتام وأسرهم. أعلنت في تقريرها للربع الأول من 2026 أن عدد مستفيديها تجاوز 41 ألفاً، وأن إنفاقها في الربع نفسه بلغ نحو 78.9 مليون ريال. وفازت بجائزة أفضل منظمة خيرية عربية لعام 2026 ضمن جوائز G2T.</p>
+        <a href="https://sabq.org/article/NKqIcr8" target="_blank" rel="noopener">المصدر ↗</a>
+       <a class="site" href="https://ensan.org.sa" target="_blank" rel="noopener">🌐 موقع الجمعية</a>
+      </div>
+    </article>
+    <article class="charity" data-c="غذاء">
+      <div class="thumb">🍽️</div>
+      <div class="info">
+        <h3><span class="logo">🍽️</span>جمعية خيرات لحفظ النعمة</h3>
+        <span class="tag">غذاء</span>
+        <p>تعمل على حفظ فائض الطعام وتقليل الهدر الغذائي وإيصاله للمحتاجين. فازت بجائزة إحسان للجمعيات الرائدة في المجال الغذائي للعام الثاني على التوالي في نسخة 2026.</p>
+        <a href="https://sabq.org/article/swZTNqL" target="_blank" rel="noopener">المصدر ↗</a>
+       <a class="site" href="https://www.google.com/search?q=%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%AE%D9%8A%D8%B1%D8%A7%D8%AA%20%D9%84%D8%AD%D9%81%D8%B8%20%D8%A7%D9%84%D9%86%D8%B9%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A" target="_blank" rel="noopener">🔎 ابحث عن موقع الجمعية</a>
+      </div>
+    </article>
+    <article class="charity" data-c="غذاء">
+      <div class="thumb">🥗</div>
+      <div class="info">
+        <h3><span class="logo">🥗</span>جمعية إكرام لحفظ الطعام</h3>
+        <span class="tag">غذاء</span>
+        <p>جمعية متخصصة في تقليل الهدر الغذائي وتوزيع فائض الطعام على المحتاجين. أعلنت إنقاذ أكثر من 405 أطنان من فائض الطعام في ثلاث مدن ومطارين.</p>
+        <a href="https://sabq.org/article/2LLrBL4" target="_blank" rel="noopener">المصدر ↗</a>
+       <a class="site" href="https://www.google.com/search?q=%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%A5%D9%83%D8%B1%D8%A7%D9%85%20%D9%84%D8%AD%D9%81%D8%B8%20%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A" target="_blank" rel="noopener">🔎 ابحث عن موقع الجمعية</a>
+      </div>
+    </article>
+    <article class="charity" data-c="صحة">
+      <div class="thumb">👁️</div>
+      <div class="info">
+        <h3><span class="logo">👁️</span>جمعية عيوني الصحية</h3>
+        <span class="tag">صحة</span>
+        <p>متخصصة في صحة العيون، وتقدم خدمات علاجية ووقائية وعمليات جراحية وبرامج فحص مبكر. حصلت على جائزة إحسان للجمعيات الرائدة في المجال الصحي في نسخة 2026.</p>
+        <a href="https://sabq.org/article/J0Y1VV4" target="_blank" rel="noopener">المصدر ↗</a>
+       <a class="site" href="https://www.google.com/search?q=%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%B9%D9%8A%D9%88%D9%86%D9%8A%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A" target="_blank" rel="noopener">🔎 ابحث عن موقع الجمعية</a>
+      </div>
+    </article>
+    <article class="charity" data-c="صحة">
+      <div class="thumb">🎀</div>
+      <div class="info">
+        <h3><span class="logo">🎀</span>جمعية زهرة لسرطان الثدي</h3>
+        <span class="tag">صحة</span>
+        <p>جمعية سعودية تعنى بالتوعية بسرطان الثدي ودعم المريضات والمتعافيات. سُجلت رسمياً عام 2007م (1428هـ) ومركزها الرئيس في الرياض، وتشمل خدماتها مناطق المملكة.</p>
+        <a href="https://saudipedia.com/ar/جمعية-زهرة-لسرطان-الثدي" target="_blank" rel="noopener">المصدر ↗</a>
+       <a class="site" href="https://zahra.org.sa" target="_blank" rel="noopener">🌐 موقع الجمعية</a>
+      </div>
+    </article>
+    <article class="charity" data-c="صحة">
+      <div class="thumb">🩺</div>
+      <div class="info">
+        <h3><span class="logo">🩺</span>جمعية الأمير فهد بن سلمان لرعاية مرضى الفشل الكلوي «كلانا»</h3>
+        <span class="tag">صحة</span>
+        <p>تساعد مرضى الفشل الكلوي في الغسيل الكلوي وزراعة الكلى وتأمين الأدوية والكشف المبكر. وقّعت اتفاقية مع وزارة الصحة لتوفير 50 جهاز غسيل كلوي.</p>
+        <a href="https://sabq.org/article/3JT6GXY" target="_blank" rel="noopener">المصدر ↗</a>
+       <a class="site" href="https://www.kellana5060.org" target="_blank" rel="noopener">🌐 موقع الجمعية</a>
+      </div>
+    </article>
+    <article class="charity" data-c="صحة">
+      <div class="thumb">🧠</div>
+      <div class="info">
+        <h3><span class="logo">🧠</span>الجمعية السعودية الخيرية لمرض الزهايمر</h3>
+        <span class="tag">صحة</span>
+        <p>تُعنى بمرضى الزهايمر وأسرهم. نشرت جريدة الوطن في أغسطس 2026 أنها حققت نسبة 99.9% في تقييم الحوكمة.</p>
+        <a href="https://www.alwatan.com.sa/article/1184802" target="_blank" rel="noopener">المصدر ↗</a>
+       <a class="site" href="http://www.alz.org.sa" target="_blank" rel="noopener">🌐 موقع الجمعية</a>
+      </div>
+    </article>
+    <article class="charity" data-c="أسر">
+      <div class="thumb">🏠</div>
+      <div class="info">
+        <h3><span class="logo">🏠</span>جمعية البر بالمنطقة الشرقية</h3>
+        <span class="tag">أسر</span>
+        <p>تقدم مساعدات مالية وعينية وتنموية للأسر المحتاجة في المنطقة الشرقية. ذكر أمينها العام أنها قدمت دعماً لنحو 150 ألف مستفيد و30 ألف أسرة في أحد الأعوام.</p>
+        <a href="https://www.alyaum.com/ampArticle/6050711" target="_blank" rel="noopener">المصدر ↗</a>
+       <a class="site" href="https://www.google.com/search?q=%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%20%D8%A8%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A" target="_blank" rel="noopener">🔎 ابحث عن موقع الجمعية</a>
+      </div>
+    </article>
+    <article class="charity" data-c="أسر">
+      <div class="thumb">🤲</div>
+      <div class="info">
+        <h3><span class="logo">🤲</span>الجمعية الخيرية بالبرك</h3>
+        <span class="tag">أسر</span>
+        <p>جمعية محلية تخدم محافظة البرك، وتدعم الفقراء والأرامل والمطلقات والأيتام والمرضى. يذكر تقريرها السنوي أن عدد المستفيدين 1,724 أسرة.</p>
+        <a href="https://www.albirk.org.sa/annual-report/" target="_blank" rel="noopener">المصدر ↗</a>
+       <a class="site" href="https://www.albirk.org.sa" target="_blank" rel="noopener">🌐 موقع الجمعية</a>
+      </div>
+    </article>
+    <article class="charity" data-c="إعاقة">
+      <div class="thumb">♿</div>
+      <div class="info">
+        <h3><span class="logo">♿</span>جمعية الأمير عبد المجيد للمعوقين</h3>
+        <span class="tag">إعاقة</span>
+        <p>جمعية خيرية في مكة المكرمة تقدم خدمات مجانية للأطفال ذوي الإعاقة الذهنية والجسدية عبر مراكزها، وتعمل على تأهيلهم للالتحاق بالتعليم العام.</p>
+        <a href="https://ar.wikipedia.org/wiki/قائمة_الجمعيات_الخيرية_في_السعودية" target="_blank" rel="noopener">المصدر ↗</a>
+       <a class="site" href="https://www.google.com/search?q=%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%85%D8%AC%D9%8A%D8%AF%20%D9%84%D9%84%D9%85%D8%B9%D9%88%D9%82%D9%8A%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A" target="_blank" rel="noopener">🔎 ابحث عن موقع الجمعية</a>
+      </div>
+    </article>
+</section>
+
+<section id="contact">
+  <h2>اتصل بنا</h2>
+  <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="#contact">
+    <input type="hidden" name="form-name" value="contact">
+    <p hidden><label>لا تملأ هذا الحقل: <input name="bot-field"></label></p>
+    <input type="text" name="name" placeholder="الاسم" required>
+    <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+    <textarea name="message" rows="5" placeholder="رسالتك" required></textarea>
+    <button class="btn" type="submit">إرسال</button>
+  </form>
+</section>
+
+<footer>
+  <h3>اتصل بينا</h3>
+  <p>📧 <a href="mailto:bassam20101111@gmail.com">bassam20101111@gmail.com</a></p>
+  <p><a href="#home">⬆ العودة للأعلى</a></p>
+  <p>© 2026 منصة عطاء - جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+// فلترة الجمعيات حسب التخصص
+document.querySelectorAll('.f').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.f').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+    var c=b.dataset.c;
+    document.querySelectorAll('.charity').forEach(function(a){
+      a.style.display=(c==='الكل'||a.dataset.c===c)?'flex':'none';
+    });
+  });
+});
+</script>
+</body>
+</html>
